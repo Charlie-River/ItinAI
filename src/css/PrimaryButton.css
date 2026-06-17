@@ -1,0 +1,10 @@
+.primary-button {
+    background-color: #C89B5B;
+    border: none;
+    border-radius: 10px;
+    width: 100%;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 10px;
+    margin: 0 10%;
+}

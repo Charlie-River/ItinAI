@@ -1,0 +1,59 @@
+.travel-card{
+    width: 80%;
+    max-width: 400px;
+    height: auto;
+    background-color: white;
+    display: flex;
+
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 5px #a7a5a5;
+    gap: 25px;
+    margin: 5px 0;
+}
+
+.trip-image{
+    width: 50%;
+    max-width: 400px;
+    height: 200px;
+}
+
+.travel-card-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.trip-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 8px;
+}
+
+.options-button {
+    border:none;
+    background-color: transparent;
+    position: absolute;
+    top: 10px;
+    right: 0;
+    cursor: pointer;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.trip-info p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin: 5px 0;
+
+    font-size: 14px;
+}
+.trip-info h3 {
+    margin: 40px 0 20px 0;
+    font-size: 20px;
+}

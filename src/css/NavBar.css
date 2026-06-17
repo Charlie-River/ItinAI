@@ -1,0 +1,28 @@
+nav {
+    background-color: #6b3e4e;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 60px;
+}
+
+.back-button {
+    position: absolute;
+    left: 20px;
+
+    background-color: #6b3e4e;
+    border: none;
+    align-items: center;
+    color: white;
+
+    cursor: pointer;
+}
+
+.app-title {
+    margin: 0;
+    font-weight: bold;
+    font-size: 26px;
+}
