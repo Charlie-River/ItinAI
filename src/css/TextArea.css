@@ -1,0 +1,7 @@
+.form-group textarea {
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+    resize: none;
+    font-family: 'Inter', sans-serif;
+    padding: 3px;
+}

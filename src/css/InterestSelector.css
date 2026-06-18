@@ -1,0 +1,25 @@
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.3rem;
+    margin-bottom:10px;
+}
+
+.interest-option {
+    padding: 0.5rem 0.8rem;
+    background-color: #f8f5f2;
+    border: 2px solid lightgrey;
+    border-radius: 5px;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+.interest-option:hover {
+    background-color: #efeae6;
+}
+
+.interest-option.selected {
+    border-color: #6b3e4e;
+    background-color: #f3e9ec;
+}

@@ -2,9 +2,14 @@ import { useState } from "react"
 import TextInput from "./TextInput"
 import TextArea from "./TextArea"
 import InterestSelector from "./InterestSelector"
+import PrimaryButton from "../buttons/PrimaryButton"
+import { HiLocationMarker } from "react-icons/hi";
+import { IoCalendar } from "react-icons/io5";
+import { FaWallet } from "react-icons/fa6";
 import "../../css/TripForm.css"
 
 export default function TripForm() {
+
     const [formData, setFormData] = useState({
         destination: "",
         duration: "",
@@ -45,6 +50,7 @@ export default function TripForm() {
         event.preventDefault()
 
         console.log(formData)
+        console.log(formData.interests)
 
         // Later send formData to AI service
     }
@@ -52,7 +58,12 @@ export default function TripForm() {
     return (
         <form className="trip-form" onSubmit={handleSubmit}>
             <TextInput
-                label="Destination"
+                label={
+                <>
+                <HiLocationMarker className="form-icon"/>
+                Destination
+                </>
+            }
                 name="destination"
                 placeholder="e.g. Tokyo, Japan"
                 value={formData.destination}
@@ -60,7 +71,12 @@ export default function TripForm() {
             />
 
             <TextInput
-                label="Duration"
+                label={
+                <>
+                <IoCalendar className="form-icon"/>
+                Duration
+                </>
+            }
                 name="duration"
                 placeholder="e.g. 3 days"
                 value={formData.duration}
@@ -68,7 +84,12 @@ export default function TripForm() {
             />
 
             <TextInput
-                label="Budget"
+                label={
+                <>
+                <FaWallet className="form-icon"/>
+                Budget
+                </>
+            }
                 name="budget"
                 placeholder="e.g. £2000"
                 value={formData.budget}
@@ -77,6 +98,7 @@ export default function TripForm() {
 
             <div className="form-group">
                 <label>What are you interested in?</label>
+                <p>Select all that apply</p>
 
                 <InterestSelector
                     options={interestOptions}
@@ -93,13 +115,10 @@ export default function TripForm() {
                 onChange={handleChange}
             />
 
-            {/* This button needs styling from primary - either change primary to be a reusable component or create new*/}
-            <button
+            <PrimaryButton 
+                text="Generate Itinerary"
                 type="submit"
-                className="generate-btn"
-            >
-                Generate Itinerary
-            </button>
+            />
         </form>
     )
 }

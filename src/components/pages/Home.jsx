@@ -6,8 +6,11 @@ import PageContainer from "../layout/PageContainer.jsx"
 import PrimaryButton from "../buttons/PrimaryButton.jsx"
 import TripCard from "../cards/TripCard.jsx"
 import GenerateTrip from "./GenerateTrip.jsx"
+import { useNavigate } from "react-router-dom";
 
 export default function Home(){
+
+    const navigate = useNavigate();
 
     return (
             <PageContainer>
@@ -24,7 +27,12 @@ export default function Home(){
                     <section className="card no-itinerary">
                         <h2>You have no itineraries yet</h2>
                         <p> Let's create you first adventure!</p>
-                        <PrimaryButton />
+
+                        <PrimaryButton 
+                        text="+ Generate New Itinerary" 
+                        onClick={() => navigate("/generate")} 
+                        />
+
                     </section>
 
                     {/* This will be displayed if the user has itineraries, 

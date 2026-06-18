@@ -1,16 +1,14 @@
 import "../../css/PrimaryButton.css"
-import { useNavigate } from "react-router-dom";
 
-export default function PrimaryButton({onClick}){
-
-    const navigate = useNavigate();
+export default function PrimaryButton(props){
 
     return (
         <button
             className="primary-button"
-            onClick={() => navigate("/generate")}
+            onClick={props.onClick}
+            type={props.type}
         >
-            <p>+ Generate New Itinerary</p>
+            <p>{props.text}</p>
         </button>
     )
 }

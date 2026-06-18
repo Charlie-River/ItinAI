@@ -1,3 +1,5 @@
+import "../../css/TextArea.css"
+
 export default function TextArea({
   label,
   name,

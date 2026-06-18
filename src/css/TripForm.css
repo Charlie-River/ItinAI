@@ -1,9 +1,23 @@
+.trip-form{
+    margin: 0.8rem;
+}
+
 .form-group {
     display: flex;
     flex-direction:column;
     margin-bottom: 0.5rem;
+    gap: 5px;
 }
 
 label {
     font-weight: bold;
+}
+
+.form-icon {
+    margin-right: 10px;
+}
+
+.trip-form p {
+    font-size: 14px;
+    color: rgb(51, 51, 51);
 }
